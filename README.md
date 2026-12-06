@@ -21,7 +21,7 @@
 
 ## 👋 About me
 
-I'm a Computer Engineering student at **Birzeit University** (graduating **Feb 2027**), focused on **network engineering** and **network security**. I build and troubleshoot networks in labs (routing, switching, firewalls and segmentation) and write Python to automate and analyze them.
+I'm a Computer Engineering student at **Birzeit University** (graduating **Feb 2027**), focused on **network engineering** and **network security**. During training at Telnet, I connected FortiGate firewalls, Cisco switches and Ubuntu hosts, then tested which traffic could cross each VLAN. At Birzeit, I lead undergraduate research on distinguishing network faults from security incidents.
 
 🎯 **Looking for:** Network Engineer · Network Security Engineer · NOC Engineer roles
 📍 Ramallah, Palestine · open to remote work
@@ -88,6 +88,8 @@ I'm a Computer Engineering student at **Birzeit University** (graduating **Feb 2
 
 ### 🌐 Networking & Security
 
+**OSPF failover in EVE-NG.** I built a three-router Ubuntu lab with FRRouting and disconnected the direct link during a live demonstration. OSPF rerouted through the third router with no missed pings. Restoring the link brought traffic back to its original path. [View the demo and slides](https://www.linkedin.com/feed/update/urn:li:activity:7530299442889908224/)
+
 | Project | What it shows |
 |---|---|
 | 🏢 [**virtual-enterprise-network**](https://github.com/AliKooK/virtual-enterprise-network) | GNS3 enterprise network: FortiGate firewall policies, Cisco switching, Linux systems and end devices |
@@ -103,10 +105,12 @@ I'm a Computer Engineering student at **Birzeit University** (graduating **Feb 2
 | 🤖 [**AI_Project**](https://github.com/AliKooK/AI_Project) | Image classification: Decision Tree vs Naive Bayes vs feed-forward neural network |
 | 🗄️ [**database_project**](https://github.com/AliKooK/database_project) | Database application in Python |
 
-### 🔬 Currently building
+### 🔬 Current projects and research
 
-- 🧠 **AI-based network fault diagnosis**: machine learning to detect and classify network faults *(Python)*
-- 🍄 **IoT oyster-mushroom farm**: ESP32 environment monitoring and control *(graduation project)*
+- **AI for network fault diagnosis.** I lead a supervised undergraduate project studying how faults and security incidents can produce similar symptoms. I set up an isolated Ubuntu testbed with Mininet and Open vSwitch and validated connectivity and throughput.
+- **LoRa monitoring and control.** For my graduation project, I helped design an ESP32 sensor node and LoRa gateway for an oyster mushroom chamber. My work on the design includes dashboard permissions and a Firebase event log that records who changed a setting.
+- **Alexandria dataset contribution.** I reviewed, corrected and rewrote Arabic-language database entries for Alexandria, a research project accepted at ACL 2026. [Project announcement](https://www.linkedin.com/feed/update/urn:li:activity:7460592896740663297/)
+
 
 ---
 
