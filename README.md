@@ -113,6 +113,7 @@ I'm a Computer Engineering student at **Birzeit University** (graduating **Feb 2
 ## 📫 Contact
 
 <p>
+  <a href="https://www.linkedin.com/in/ali-kook-31472536b/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Kook-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:alih99mdan@gmail.com"><img src="https://img.shields.io/badge/Email-alih99mdan%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
