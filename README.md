@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Ali%20Kook&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Network%20%26%20Security%20Engineer%20in%20the%20making&descSize=18&descAlignY=58" width="100%" alt="Ali Kook" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header" width="100%" />
+
+<h1>Ali Kook</h1>
+<h3>🛡️ Network &amp; Security Engineering</h3>
 
 <a href="https://github.com/AliKooK">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B4D8&center=true&vCenter=true&width=620&lines=CCNA-certified+Computer+Engineering+student;FortiGate+%7C+Cisco+%7C+Linux+%7C+Python;Building+and+securing+networks+in+the+lab;Open+to+Network+%2F+Security+%2F+NOC+roles" alt="Typing intro" />
